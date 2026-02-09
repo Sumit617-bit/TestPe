@@ -1,0 +1,11 @@
+
+# .env  
+
+# package directories
+./node_modules
+jspm_packages
+./worker/.env
+./worker/node_modules
+
+# Serverless directories
+# .serverless
